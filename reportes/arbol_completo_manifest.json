@@ -1,0 +1,11 @@
+{
+  "modo": "clasificacion",
+  "timestamp_inicio": "20260518_053348",
+  "ruta_dataset": null,
+  "ruta_modelo": "modelos/arbol_completo.joblib",
+  "ruta_reporte_crudo": "reportes/arbol_completo.json",
+  "ruta_reporte_legible": "reportes/arbol_completo.md",
+  "modelos_a_entrenar": [
+    "arbol"
+  ]
+}

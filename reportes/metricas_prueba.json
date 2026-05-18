@@ -1,0 +1,96 @@
+{
+  "version": "modelo_diabetes_v20260518_062710.joblib",
+  "timestamp": "20260518_062710",
+  "mejor_modelo": "linear_svc",
+  "mejor_modelo_por_roc_auc": "linear_svc",
+  "mejor_modelo_por_pr_auc": "linear_svc",
+  "modelos": {
+    "linear_svc": {
+      "nombre_modelo": "linear_svc",
+      "roc_auc": 0.7851835664335665,
+      "pr_auc": 0.43530611858193424,
+      "sensibilidad": 0.8409090909090909,
+      "especificidad": 0.5897435897435898,
+      "f1_clase_positiva": 0.5103448275862069,
+      "brier_score": 0.19615436175299655,
+      "accuracy": 0.645,
+      "matriz_confusion": [
+        [
+          92,
+          64
+        ],
+        [
+          7,
+          37
+        ]
+      ]
+    },
+    "arbol": {
+      "nombre_modelo": "arbol",
+      "roc_auc": 0.6955128205128205,
+      "pr_auc": 0.3518810601717844,
+      "sensibilidad": 0.7954545454545454,
+      "especificidad": 0.6025641025641025,
+      "f1_clase_positiva": 0.49645390070921985,
+      "brier_score": 0.20213109819746614,
+      "accuracy": 0.645,
+      "matriz_confusion": [
+        [
+          94,
+          62
+        ],
+        [
+          9,
+          35
+        ]
+      ]
+    },
+    "gbm": {
+      "nombre_modelo": "gbm",
+      "roc_auc": 0.7106643356643356,
+      "pr_auc": 0.36845844223057755,
+      "sensibilidad": 0.2727272727272727,
+      "especificidad": 0.9038461538461539,
+      "f1_clase_positiva": 0.3380281690140845,
+      "brier_score": 0.16785676659708484,
+      "accuracy": 0.765,
+      "matriz_confusion": [
+        [
+          141,
+          15
+        ],
+        [
+          32,
+          12
+        ]
+      ]
+    },
+    "mlp": {
+      "nombre_modelo": "mlp",
+      "roc_auc": 0.7398018648018648,
+      "pr_auc": 0.3932466654671769,
+      "sensibilidad": 0.6136363636363636,
+      "especificidad": 0.7051282051282052,
+      "f1_clase_positiva": 0.46153846153846156,
+      "brier_score": 0.2026809320295231,
+      "accuracy": 0.685,
+      "matriz_confusion": [
+        [
+          110,
+          46
+        ],
+        [
+          17,
+          27
+        ]
+      ]
+    }
+  },
+  "desbalance": {
+    "ratio": 3.524886877828054,
+    "pct_clase_0": 0.779,
+    "pct_clase_1": 0.221,
+    "recomendacion": "submuestreo"
+  },
+  "ruta_modelo_versionado": "modelos/modelo_diabetes_v20260518_062710.joblib"
+}

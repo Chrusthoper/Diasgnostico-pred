@@ -1,0 +1,36 @@
+{
+  "version": "modelo_diabetes_v20260518_044706.joblib",
+  "timestamp": "20260518_044706",
+  "mejor_modelo": "svm",
+  "mejor_modelo_por_roc_auc": "svm",
+  "mejor_modelo_por_pr_auc": "svm",
+  "modelos": {
+    "svm": {
+      "nombre_modelo": "svm",
+      "roc_auc": 0.8078379953379954,
+      "pr_auc": 0.48701498027667384,
+      "sensibilidad": 0.022727272727272728,
+      "especificidad": 1.0,
+      "f1_clase_positiva": 0.044444444444444446,
+      "brier_score": 0.14183897045399071,
+      "accuracy": 0.785,
+      "matriz_confusion": [
+        [
+          156,
+          0
+        ],
+        [
+          43,
+          1
+        ]
+      ]
+    }
+  },
+  "desbalance": {
+    "ratio": 3.524886877828054,
+    "pct_clase_0": 0.779,
+    "pct_clase_1": 0.221,
+    "recomendacion": "submuestreo"
+  },
+  "ruta_modelo_versionado": "modelos/modelo_diabetes_v20260518_044706.joblib"
+}

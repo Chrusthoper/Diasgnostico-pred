@@ -1,0 +1,11 @@
+{
+  "modo": "clasificacion",
+  "timestamp_inicio": "20260518_044700",
+  "ruta_dataset": "datos/brutos/diabetes_prueba.csv",
+  "ruta_modelo": "modelos/prueba.joblib",
+  "ruta_reporte_crudo": "reportes/prueba.json",
+  "ruta_reporte_legible": "reportes/prueba.md",
+  "modelos_a_entrenar": [
+    "svm"
+  ]
+}
