@@ -1,3 +1,28 @@
+"""
+🎓 Módulo: Comparador de Modelos v2.0
+==========================================
+
+Este módulo implementa la comparación optimizada de modelos de ML para diagnóstico de diabetes.
+
+🔬 CAMBIOS v2.0 - Pipeline Optimizado:
+1. Reemplazo de RBF-SVM por LinearSVC (O(n²) → O(n))
+2. Eliminación de GridSearch costoso
+3. Calibración de probabilidades con CalibratedClassifierCV
+4. Soporte para entrenamiento paralelo
+
+📊 MODELOS IMPLEMENTADOS:
+- linear_svc: LinearSVC con calibración isotónica (rápido, O(n))
+- arbol: Árbol de decisión (interpretable, O(n log n))
+- gbm: Gradient Boosting (balance desempeño/interpretabilidad)
+- mlp: Red neuronal (flexible, O(n × épocas))
+
+🎯 OBJETIVO:
+Comparar múltiples modelos de manera eficiente y seleccionar el mejor según métricas clínicas.
+
+Autor: Pipeline Optimizado v2.0
+Fecha: 2026-05-18
+"""
+
 from __future__ import annotations
 
 import logging
@@ -47,7 +72,7 @@ class ComparadorModelos:
         """
         self._preprocesador = ConstructorPreprocesador(use_knn=use_knn, use_smote=use_smote, smote_kwargs=smote_kwargs)
         # Catálogo central: aquí se define qué modelos compiten y qué hiperparámetros se exploran.
-        # La SVM se registra con GridSearch porque es el modelo del que más depende el ajuste fino.
+        # LinearSVC se usa con CalibratedClassifierCV para obtener probabilidades sin grid search costoso.
         self._catalogo_modelos = {
             "linear_svc": {
                 "estimador": CalibratedClassifierCV(

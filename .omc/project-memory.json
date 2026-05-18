@@ -1,0 +1,294 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1779089258432,
+  "projectRoot": "/mnt/workdata/projects/Diagnostico-pred",
+  "techStack": {
+    "languages": [
+      {
+        "name": "Python",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "pyproject.toml"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "fastapi",
+        "version": null,
+        "category": "backend"
+      },
+      {
+        "name": "pytest",
+        "version": null,
+        "category": "testing"
+      }
+    ],
+    "packageManager": null,
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": null,
+    "testCommand": "pytest",
+    "lintCommand": "ruff check",
+    "devCommand": null,
+    "scripts": {}
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "docs",
+      "scripts"
+    ],
+    "gitBranches": null
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "Diasgnostico_pred.egg-info": {
+      "path": "Diasgnostico_pred.egg-info",
+      "purpose": null,
+      "fileCount": 5,
+      "lastAccessed": 1779089258405,
+      "keyFiles": [
+        "PKG-INFO",
+        "SOURCES.txt",
+        "dependency_links.txt",
+        "requires.txt",
+        "top_level.txt"
+      ]
+    },
+    "__pycache__": {
+      "path": "__pycache__",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1779089258407,
+      "keyFiles": [
+        "config.cpython-314.pyc"
+      ]
+    },
+    "api": {
+      "path": "api",
+      "purpose": "API routes",
+      "fileCount": 4,
+      "lastAccessed": 1779089258413,
+      "keyFiles": [
+        "__init__.py",
+        "config.py",
+        "esquemas.py",
+        "main.py"
+      ]
+    },
+    "datos": {
+      "path": "datos",
+      "purpose": null,
+      "fileCount": 0,
+      "lastAccessed": 1779089258415,
+      "keyFiles": []
+    },
+    "docs": {
+      "path": "docs",
+      "purpose": "Documentation",
+      "fileCount": 7,
+      "lastAccessed": 1779089258418,
+      "keyFiles": [
+        "DECISIONES_DISENO.md",
+        "DOCUMENTATION_GUIDELINES.md",
+        "PLAN_CORRECIONES.md",
+        "ProgramaMateria.md",
+        "ROADMAP.md"
+      ]
+    },
+    "entrenamiento": {
+      "path": "entrenamiento",
+      "purpose": null,
+      "fileCount": 12,
+      "lastAccessed": 1779089258419,
+      "keyFiles": [
+        "__init__.py",
+        "cargador_datos.py",
+        "comparador_modelos.py",
+        "comparador_modelos.py.backup",
+        "descargador_dataset.py"
+      ]
+    },
+    "inferencia": {
+      "path": "inferencia",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1779089258419,
+      "keyFiles": [
+        "__init__.py",
+        "predictor.py"
+      ]
+    },
+    "logs": {
+      "path": "logs",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1779089258420,
+      "keyFiles": [
+        "pipeline_v2.log"
+      ]
+    },
+    "metadata_modelos": {
+      "path": "metadata_modelos",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1779089258421,
+      "keyFiles": [
+        "LEEME.md"
+      ]
+    },
+    "modelos": {
+      "path": "modelos",
+      "purpose": null,
+      "fileCount": 11,
+      "lastAccessed": 1779089258421,
+      "keyFiles": [
+        "arbol_completo.joblib",
+        "modelo_diabetes_v20260518_044706.joblib",
+        "modelo_diabetes_v20260518_045200.joblib",
+        "modelo_diabetes_v20260518_053353.joblib",
+        "modelo_diabetes_v20260518_062710.joblib"
+      ]
+    },
+    "notebooks": {
+      "path": "notebooks",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1779089258422,
+      "keyFiles": [
+        "01_eda_regionalizado.ipynb"
+      ]
+    },
+    "pruebas": {
+      "path": "pruebas",
+      "purpose": null,
+      "fileCount": 10,
+      "lastAccessed": 1779089258423,
+      "keyFiles": [
+        "__init__.py",
+        "test_api.py",
+        "test_cargador.py",
+        "test_comparador.py",
+        "test_descargador_dataset.py"
+      ]
+    },
+    "registro_decisiones": {
+      "path": "registro_decisiones",
+      "purpose": null,
+      "fileCount": 1,
+      "lastAccessed": 1779089258423,
+      "keyFiles": [
+        "trazabilidad.py"
+      ]
+    },
+    "reportes": {
+      "path": "reportes",
+      "purpose": null,
+      "fileCount": 23,
+      "lastAccessed": 1779089258424,
+      "keyFiles": [
+        "arbol_completo.json",
+        "arbol_completo.md",
+        "arbol_completo_manifest.json",
+        "calibracion_arbol.png",
+        "calibracion_gbm.png"
+      ]
+    },
+    "scripts": {
+      "path": "scripts",
+      "purpose": "Build/utility scripts",
+      "fileCount": 3,
+      "lastAccessed": 1779089258426,
+      "keyFiles": [
+        "generar_muestra_2000.py",
+        "generar_reporte_legible.py",
+        "run_minima.ps1"
+      ]
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "dashboard_por_modelo.py",
+      "accessCount": 10,
+      "lastAccessed": 1779092060525,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "accessCount": 6,
+      "lastAccessed": 1779091873506,
+      "type": "file"
+    },
+    {
+      "path": "dashboard_simple.py",
+      "accessCount": 4,
+      "lastAccessed": 1779089967420,
+      "type": "file"
+    },
+    {
+      "path": "entrenamiento/comparador_modelos.py",
+      "accessCount": 2,
+      "lastAccessed": 1779092058410,
+      "type": "file"
+    },
+    {
+      "path": "reportes/metricas_v2_final.md",
+      "accessCount": 1,
+      "lastAccessed": 1779089335348,
+      "type": "file"
+    },
+    {
+      "path": "mejoras_arbol.md",
+      "accessCount": 1,
+      "lastAccessed": 1779089345712,
+      "type": "file"
+    },
+    {
+      "path": "mejoras_especificas_arbol.md",
+      "accessCount": 1,
+      "lastAccessed": 1779089490017,
+      "type": "file"
+    },
+    {
+      "path": "reportes/analisis_umbral_optimo.md",
+      "accessCount": 1,
+      "lastAccessed": 1779090138460,
+      "type": "file"
+    },
+    {
+      "path": "proceso_analisis_explicado.md",
+      "accessCount": 1,
+      "lastAccessed": 1779090550953,
+      "type": "file"
+    },
+    {
+      "path": "explicacion_proceso_completo.md",
+      "accessCount": 1,
+      "lastAccessed": 1779090813283,
+      "type": "file"
+    },
+    {
+      "path": "RESUMEN_FINAL_PROYECTO.md",
+      "accessCount": 1,
+      "lastAccessed": 1779091066703,
+      "type": "file"
+    },
+    {
+      "path": "docs/guias/guia_optimizacion_pipeline.md",
+      "accessCount": 1,
+      "lastAccessed": 1779092023254,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

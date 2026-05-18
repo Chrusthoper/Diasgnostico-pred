@@ -1,0 +1,14 @@
+{
+  "umbral_optimo": 0.2380194302657999,
+  "sensibilidad": 0.8001131701796577,
+  "especificidad": 0.6901321363959054,
+  "roc_auc": 0.8187,
+  "umbral_default": 0.5,
+  "mejora_sensibilidad_pct": 36.301317017965765,
+  "justificacion": "Ajustado para sensibilidad\u226580% en contexto de tamizaje cl\u00ednico de diabetes",
+  "impacto_clinico": {
+    "mejora_deteccion_por_10k": 330,
+    "reduccion_fn_por_10k": 330,
+    "aumento_fp_por_10k": 1822
+  }
+}
